@@ -1,4 +1,6 @@
-***What is MediaPlayController?***
+Welcome to the MediaPlayController.Net wiki!
+
+***What is it?***
 
 Windows Application that lets you play multiple audio files in a folder with easy setup, controlled playback, rewind and forward, progress indicator etc, ideal for theater productions.
 
